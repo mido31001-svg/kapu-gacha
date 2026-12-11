@@ -1,0 +1,50 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 mido31001-svg",
+    "categories": [
+      "LIFESTYLE",
+      "ENTERTAINMENT"
+    ],
+    "info": {
+      "ja": {
+        "title": "Kapu Gacha（カプガチャ）",
+        "subtitle": "休日の朝に新しい趣味と出会うガチャ",
+        "description": "休日の朝、ヒマだけど何をしよう？そんなときは、ガチャの妖精「カプ」といっしょにガチャを回してみましょう。カプセルから出てくるのは「今日のミッション」。新しい趣味との出会いが待っています。\n\n■ 気分と時間でガチャを回す\n・きぶんは「外に出たい」「家でまったり」「手を動かす」「おいしいもの」の4種類\n・じかんは「1時間」「半日」「1日」から選べます\n・気分を選ばなければ、カプにおまかせ\n\n■ ミッションカードで、やってみる\n・趣味はミッション形式。やることリストが3つついています\n・チェックをぜんぶつけて「やってみた！」を押すとスタンプがもらえます\n・気分が乗らないときは、べつのミッションに変えることもできます\n・写真散歩、水彩スケッチ、ハンドドリップコーヒーなど、全20種類のミッション\n\n■ たまに出る金色のレアカプセル\n・レアミッションをクリアすると、特別な金色スタンプがもらえます\n\n■ スタンプ帳\n・集めたスタンプ、ためした趣味の数、クリア回数、金色スタンプの数を確認できます\n・スタンプをタップすると、はじめてクリアした日とクリア回数が見られます\n・記録はスマホの中に保存されます\n\nミント＆ピンクのやさしいパステルカラーで、カプが話しかけながら応援してくれます。日本語と英語の切り替えにも対応しています。\n\n休日の過ごし方に迷いがちな方、新しい趣味を探している方におすすめです。",
+        "keywords": [
+          "趣味さがし",
+          "休日の過ごし方",
+          "スタンプ帳",
+          "ミッション",
+          "暇つぶし",
+          "おでかけ"
+        ],
+        "promoText": "休日の朝、カプと回すガチャで「今日のミッション」に出会おう。やってみたらスタンプをゲット。たまに出る金色のレアカプセルもお楽しみに！",
+        "marketingUrl": "https://mido31001-svg.github.io/kapu-gacha/",
+        "supportUrl": "https://github.com/mido31001-svg/kapu-gacha/issues",
+        "privacyPolicyUrl": "https://mido31001-svg.github.io/kapu-gacha/privacy.html#ja"
+      },
+      "en-US": {
+        "title": "Kapu Gacha",
+        "subtitle": "Spin for a new hobby mission",
+        "description": "Got a free morning on your day off but no idea what to do? Spin the capsule machine with Kapu, the gacha fairy, and get \"today's mission\": a small way to try a new hobby.\n\nPick your mood and your time\n- 4 moods: Go outside, Relax at home, Make something, Tasty food\n- 3 time options: 1 hour, half day, full day\n- Skip the mood and Kapu will choose for you\n\nMission cards\n- Each hobby comes as a mission with a 3-step to-do list\n- Check every step and tap \"I did it!\" to earn a stamp\n- Not feeling it? Try a different mission\n- 20 missions, from photo walks and watercolor sketches to pour-over coffee\n\nGolden rare capsules\n- Every now and then a gold capsule appears. Clear its rare mission to earn a gold stamp\n\nYour stamp book\n- See your stamps, how many hobbies you've tried, missions cleared and gold stamps\n- Tap a stamp to see when you first cleared it and how many times\n- Your records are saved on your phone\n\nSoft mint and pink pastels, with Kapu cheering you on. Switch between Japanese and English anytime.\n\nFor anyone who wants a fresh idea for their day off, or is looking for a new hobby.",
+        "keywords": [
+          "hobby",
+          "weekend",
+          "mission",
+          "stamp book",
+          "day off",
+          "boredom",
+          "checklist",
+          "ideas",
+          "activities",
+          "challenge"
+        ],
+        "promoText": "Spin the gacha with Kapu and discover today's hobby mission. Finish the steps, collect stamps, and watch out for golden rare capsules!",
+        "marketingUrl": "https://mido31001-svg.github.io/kapu-gacha/",
+        "supportUrl": "https://github.com/mido31001-svg/kapu-gacha/issues",
+        "privacyPolicyUrl": "https://mido31001-svg.github.io/kapu-gacha/privacy.html#en"
+      }
+    }
+  }
+}

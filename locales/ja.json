@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Kapu Gacha（カプガチャ）"
+  },
+  "android": {
+    "app_name": "Kapu Gacha（カプガチャ）"
+  }
+}
